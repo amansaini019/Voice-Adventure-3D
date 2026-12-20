@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Adventure 3D</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+<body>
+    <main id="game-container"></main>
+
+    <div id="game-ui">
+        <h1>Voice Adventure 3D</h1>
+        <p id="status">Loading...</p>
+        <p id="score">Score: 0</p>
+        <p id="coins">Coins: 0</p>
+        <p id="lives">Lives: ❤❤❤</p>
+    </div>
+
+    <button id="pause-btn" title="Pause / Resume">❚❚</button>
+    <button id="lang-btn" title="Voice language">EN</button>
+    <div id="heard">🎤 Mic off</div>
+
+    <button id="mic-btn" title="Microphone on/off">🎤</button>
+    <button id="jump-btn">⬆<span>Jump</span></button>
+
+    <div id="overlay">
+        <div class="panel">
+            <h2 id="overlay-title">Voice Adventure 3D</h2>
+            <p id="overlay-text">
+                Run • Jump • Collect • Enjoy<br><br>
+                Voice commands: <b>run</b>, <b>jump</b>, <b>left</b>, <b>right</b>, <b>stop</b><br>
+                Hindi: <b>भागो</b>, <b>कूदो</b>, <b>बाएं</b>, <b>दाएं</b>, <b>रुको</b><br>
+                Keyboard: Space / ← → / P
+            </p>
+            <button id="start-btn" disabled>Loading...</button>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
