@@ -50,6 +50,18 @@ The game provides an engaging environment where players avoid obstacles, collect
 | Swipe Left | Move Left |
 | Swipe Right | Move Right |
 
+## 📸 Game Screenshots
+
+### Start Screen
+![Start Screen](screenshots/start-screen.png)
+
+### Gameplay
+![Gameplay](screenshots/gameplay.png)
+
+### Game Over
+![Game Over](screenshots/game-over.png)
+
+
 ## 🗣️ Voice Controls
 
 The game supports voice commands in Hindi and English.
