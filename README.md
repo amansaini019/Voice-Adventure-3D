@@ -127,11 +127,35 @@ Voice Controller Game/
 
 ## 👨‍💻 Project Developers
 
-| S. No. | Developer Name | Branch |
-|---|---|---|
-| 1 | Aman Saini | B.Tech CS-AI |
-| 2 | Shivam Saini | B.Tech CS-DS |
-| 3 | Neeraj Verma | B.Tech CS-DS |
+### 🚀 Lead Developer & Project Lead
+
+**Aman Saini** — B.Tech CS-AI
+
+- Overall game concept and development.
+- 3D game environment using Three.js.
+- Game mechanics, JavaScript logic and player controls.
+- Voice command integration.
+- GitHub repository management and deployment.
+
+### 🎨 UI/UX & Design Contributor
+
+**Shivam Saini** — B.Tech CS-DS
+
+- User interface design assistance.
+- Visual elements and gameplay presentation.
+- UI testing and design improvements.
+
+### 🧪 Testing & Documentation Contributor
+
+**Neeraj Verma** — B.Tech CS-DS
+
+- Gameplay testing and bug identification.
+- Game functionality verification.
+- Project documentation assistance.
+
+---
+
+**Developed as a collaborative B.Tech Second Year Mini Project.**
 
 ## 🎓 Academic Information
 
