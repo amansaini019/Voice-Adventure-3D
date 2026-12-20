@@ -53,13 +53,13 @@ The game provides an engaging environment where players avoid obstacles, collect
 ## 📸 Game Screenshots
 
 ### Start Screen
-![Start Screen](screenshots/start-screen.png)
+![Start Screen](Screenshots/start-screen.png)
 
 ### Gameplay
-![Gameplay](screenshots/gameplay.png)
+![Gameplay](Screenshots/gameplay.png)
 
 ### Game Over
-![Game Over](screenshots/game-over.png)
+![Game Over](Screenshots/game-over.png)
 
 
 ## 🗣️ Voice Controls
